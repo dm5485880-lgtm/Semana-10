@@ -1,0 +1,18 @@
+Iteración Semana 10.
+
+ ¿Qué 2 tareas del backlog harías primero? 
+
+1. Como vecino quiero registrar una denuncia sobre irregularidades en obras públicas para dar aviso a las autoridades.
+
+ 2. Como integrante de la junta comunal quiero adjuntar fotos y documentos a los reportes para respaldar la información presentada.
+
+ ¿Por qué son las más importantes? 
+
+Son la base de toda la herramienta: sin la opción de registrar denuncias no hay información que gestionar, y sin soportes los reportes no tienen validez ni credibilidad ante la comunidad y las entidades públicas. Son los cimientos para que funcione todo el resto del sistema.
+
+ ¿Qué significa para ti que una tarea esté “terminada”? 
+Definición simple con 3 criterios: 
+
+ Funciona tal como se describe en la historia de usuario. 
+ Fue probada y no tiene fallos en los casos de uso comunes.
+ Quedó registrada en el control de versiones. 

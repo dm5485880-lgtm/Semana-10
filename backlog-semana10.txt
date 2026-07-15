@@ -1,0 +1,11 @@
+Historias de usuario - Solución de Veeduría y Gestión Comunitaria
+
+Como vecina quiero registrar una denuncia sobre irregularidades en obras públicas para dar aviso a las autoridades. 
+
+Como integrante de la junta comunal quiero adjuntar fotos y documentos a los reportes para respaldar la información presentada. 
+
+Como veedor ciudadano quiero consultar el presupuesto asignado a proyectos locales para verificar su correcta utilización. 
+
+Como habitante de la zona quiero recibir actualizaciones por correo sobre el estado de las denuncias que he presentado. 
+
+Como representante de la comunidad quiero generar informes consolidados para presentar ante las entidades municipales. 
